@@ -24,7 +24,8 @@ Account creation
     [Documentation]           Verif new account creation in sales console
     [tags]                    Account 
     Appstate                Home 
-    Login To Salesforce     # login block
+   Login To Salesforce     # login block
+    
     VerifyText                Accounts
     ClickText                 Accounts
     ClickText                 New
@@ -69,7 +70,7 @@ Account creation
     TypeText                  Shipping Street             ${Billingstreet}
     TypeText                  Shipping City               ${billingcity}
     TypeText                  Shipping Zip/Postal Code    ${Billingzip}
-    TypeText                  Shipping State/Province     ${Account.BillingState}
+    TypeText                  Shipping State/Province     ${${Account.Billing State}}
     Typetext                  Shipping Country            ${Billing_Country}
     # Entering Addtional Information
     PickList                  Customer Priority           ${Account.Customer Priority}
