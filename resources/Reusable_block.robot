@@ -10,9 +10,8 @@ Library                   DateTime
 *** Keywords ***  
 Login To Salesforce
     [Documentation]       Reusable block for login. Uses the CRT variables login_url, username and password by default.
-    LaunchApp             sales
-    #ClickText             Sales
-     VerifyText            sales
+    LaunchApp               Sales
+    VerifyText              Sales
 Logout From Salesforce
     [Documentation]       Reusable block for logout. Opens the profile menu and logs out.
     ClickText             View profile
