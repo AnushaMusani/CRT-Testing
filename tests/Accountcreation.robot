@@ -3,7 +3,7 @@
 
 *** Settings ***
 Resource                      ../resources/common.robot
-Resource                      ../resources/Reusable_block.Robot
+Resource                      ../resources/Reusable_block.robot
 Suite Setup                   Setup Browser
 Suite Teardown                End suite
 Library                       DateTime
