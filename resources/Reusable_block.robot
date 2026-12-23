@@ -10,6 +10,7 @@ Library                   DateTime
 *** Keywords ***  
 Login To Salesforce
     [Documentation]       Reusable block for login. Uses the CRT variables login_url, username and password by default.
+    Appstate                Home 
     LaunchApp               Sales
     VerifyText              Sales
 Logout From Salesforce
