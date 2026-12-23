@@ -22,10 +22,8 @@ ${secret}                     ${NONE}                     # SHOULD BE GIVEN IN C
 *** Test Cases ***
 Account creation
     [Documentation]           Verif new account creation in sales console
-    [tags]                    Account 
-    Appstate                Home 
-   Login To Salesforce     # login block
-    
+    [tags]                    Account
+    Login To Salesforce       # login block
     VerifyText                Accounts
     ClickText                 Accounts
     ClickText                 New
@@ -118,7 +116,7 @@ Account creation
     VerifyField               Upsell Opportunity          ${Account.Upsell Opportunity}
     Scrollto                  Description
     VerifyField               Description                 ${Account.Description}
-    Logout From Salesforce   #Logout block
+    Logout From Salesforce    #Logout block
 
 
 
